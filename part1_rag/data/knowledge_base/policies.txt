@@ -1,0 +1,43 @@
+NORTHWIND ROBOTICS - CUSTOMER POLICIES
+
+This document describes the customer-facing policies of Northwind Robotics for returns, warranties, support, shipping, software updates, and data privacy. These policies apply to purchases made directly from Northwind Robotics.
+
+RETURN AND REFUND POLICY
+
+Consumer products, which include the FrostBot 200 and the TidyTrail, can be returned within 45 days of the delivery date for a refund. If the product has been opened and used, Northwind charges a restocking fee of 15 percent of the purchase price. If the product is returned unopened and in its original packaging, there is no restocking fee. Refunds are issued to the original payment method within 10 business days after the returned product is received at the Duluth warehouse. Customers must contact support to receive a return authorization number before shipping a product back.
+
+Industrial products, which include the HarborHand H7 and the AgriSprout S3, follow a different policy. These products have a 30-day acceptance test period that begins on the day of installation. If the product does not meet the specifications in the sales agreement during this period, the customer may return it for a full refund. After the 30-day acceptance period ends, industrial products cannot be returned, but they remain covered by the warranty.
+
+WARRANTY COVERAGE
+
+The FrostBot 200 has a 3-year limited warranty. The TidyTrail has a 2-year limited warranty. The HarborHand H7 has a 5-year warranty or 20,000 operating hours, whichever comes first. The AgriSprout S3 has a 4-year warranty. Batteries are covered separately for 18 months on all products. The warranty does not cover damage caused by flooding, by lifting loads above the stated maximum, or by unauthorized modifications to the robot's software.
+
+CUSTOMER SUPPORT HOURS AND CONTACT INFORMATION
+
+The standard support line is 1-800-555-0142. It is open Monday through Friday from 7:00 AM to 8:00 PM Central Time, and on Saturdays from 9:00 AM to 2:00 PM Central Time. Support is closed on Sundays and on major holidays. Customers can also send email to support@northwindrobotics.example, and the company promises a reply within one business day.
+
+Industrial customers with a HarborHand H7 or an AgriSprout S3 have access to an emergency line, 1-800-555-0177, which operates 24 hours a day, 7 days a week. If a HarborHand H7 needs to be repaired and cannot be fixed within 48 hours, Northwind will ship a loaner robot to the customer at no charge.
+
+REPAIRS
+
+Standard repairs for consumer products take about 10 business days from the day the robot arrives at the repair center. Customers in Europe send their products to the Rotterdam service center, and customers in North America send them to Duluth. Repairs under warranty are free, including return shipping.
+
+SHIPPING
+
+Shipping is free for orders above $500 within the United States, and delivery takes 5 to 7 business days. International orders take 10 to 14 business days, and customers are responsible for any import duties. Industrial products are delivered and installed by a Northwind technician, and the installation appointment is scheduled within 21 days of the order.
+
+SOFTWARE UPDATES
+
+Northwind releases NorthOS updates every quarter, on the first Tuesday of March, June, September, and December. Updates are free for the life of the product. Customers can enable automatic updates in the Northwind mobile app. Critical security patches may be released outside of this schedule.
+
+TRADE-IN PROGRAM
+
+Customers who own an older Northwind robot can trade it in when buying a new one and receive a credit of 20 percent of the new product's price. The trade-in robot must power on and must not have water damage.
+
+DATA AND PRIVACY
+
+The cameras on Northwind robots record video only to help the robot navigate. This footage is stored locally on the robot and is automatically deleted after 14 days. Northwind does not upload camera footage to the cloud unless the customer turns on the "Share Diagnostic Video" option in the mobile app. Customers can delete all stored data at any time by performing a factory reset.
+
+EMPLOYEE POLICIES
+
+Full-time employees receive 24 days of paid time off per year. All offices follow a remote-work-Friday policy, which means employees may work from home every Friday. New employees receive a laptop and a plush Nimbus toy during their first week.

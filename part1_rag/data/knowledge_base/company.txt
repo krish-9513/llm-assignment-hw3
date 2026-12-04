@@ -1,0 +1,37 @@
+NORTHWIND ROBOTICS - COMPANY OVERVIEW
+
+Northwind Robotics is a mid-sized robotics manufacturer that designs machines for cold climates, warehouses, and greenhouses. The company was founded in 2017 in Duluth, Minnesota, by three people who met while working at the Lake Superior Engineering Institute: Dr. Marisol Tanaka-Reyes, Elias Brandvold, and Priya Venkataraghavan. Dr. Tanaka-Reyes serves as Chief Executive Officer, Elias Brandvold is the Chief Technology Officer, and Priya Venkataraghavan is the Chief Operating Officer. The founders chose the name "Northwind" because their first prototype was tested outdoors on a frozen pier during a winter storm with strong winds from the north.
+
+HEADQUARTERS AND OFFICES
+
+The company headquarters is located at 418 Lakeshore Avenue, Duluth, Minnesota. This building houses the main design laboratory, the executive team, and the original assembly line. Northwind opened its first international office in Rotterdam, Netherlands, in 2021, which handles sales and service for all of Europe. A second international office opened in Pune, India, in 2022, and it is the company's main software development center. As of March 2026, Northwind Robotics employs 347 people across the three locations: 189 in Duluth, 74 in Rotterdam, and 84 in Pune.
+
+PRODUCTS
+
+Northwind currently sells four main products.
+
+The FrostBot 200 is an autonomous sidewalk and driveway snow-clearing robot. It costs $4,850 and runs for up to 6 hours on a single charge. The FrostBot 200 can clear a snowfall of up to 12 inches deep and uses heated rubber treads so that it does not slip on ice. It was launched in October 2019 and is the company's best-selling product.
+
+The HarborHand H7 is an industrial robotic picking arm designed for warehouses and shipping docks. It costs $38,200 and can lift loads of up to 45 kilograms. The HarborHand H7 was released in 2021 and is currently used by distribution centers in Minnesota, Wisconsin, and the Netherlands.
+
+The TidyTrail is a small indoor cleaning robot for homes and offices. It is the cheapest product in the lineup at $1,299. The TidyTrail was released in April 2022 and comes in two colors, glacier white and spruce green.
+
+The AgriSprout S3 is a greenhouse monitoring robot that rolls between plant rows and measures humidity, soil moisture, and leaf temperature. It costs $9,400 and was introduced in 2024.
+
+All Northwind products run on the company's operating system, NorthOS. The current version is NorthOS 4.2, which was released in September 2025 and added improved obstacle detection.
+
+FUNDING AND FINANCIAL RESULTS
+
+Northwind Robotics raised a seed round of $3.5 million in 2018 from a group of Minnesota angel investors. In June 2023, the company closed a Series B funding round of $27 million, led by Polar Star Ventures, a venture capital firm based in Minneapolis. The money from the Series B round was used to open the Pune office's expanded engineering center and to build a second assembly line in Duluth. In 2025, the company reported total revenue of $41.6 million, which was a 31 percent increase over the previous year. The company has not yet been profitable, but its leadership has stated a goal of reaching profitability by the end of 2027.
+
+COMPANY CULTURE AND MASCOT
+
+The official company mascot is an arctic fox named Nimbus. Nimbus appears on all product packaging and in the mobile app. Every employee receives a small plush Nimbus on their first day. The company holds an event called "Founders' Freeze" every January 14, the anniversary of its first successful outdoor test, during which all offices stop work at noon for a shared meal. Northwind also donates one FrostBot 200 each winter to a senior living community in the Duluth area.
+
+AWARDS AND PARTNERSHIPS
+
+In 2022, the FrostBot 200 won the Cold Climate Innovation Award from the Great Lakes Technology Council. In 2024, the HarborHand H7 was named "Best Warehouse Robot" at the Rotterdam Logistics Expo. Northwind has a research partnership with the Lake Superior Engineering Institute, where the founders first met, and it sponsors four graduate fellowships there every year.
+
+FUTURE PLANS
+
+The company announced that it plans to release a fifth product, a bridge-inspection drone called the SkyWarden, in the spring of 2027. Northwind also plans to open a fourth office in Toronto, Canada, in 2027 to serve customers in North America's northern cities.
