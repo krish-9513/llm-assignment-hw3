@@ -161,12 +161,3 @@ python mcp_client.py
 - all-MiniLM-L6-v2: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
 - medalpaca/medical_meadow_medical_flashcards: https://huggingface.co/datasets/medalpaca/medical_meadow_medical_flashcards
 
-**Papers**
-- Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks* (2020)
-- Hu et al., *LoRA: Low-Rank Adaptation of Large Language Models* (2021)
-
-**LLM assistance**
-- Claude (Anthropic) was used for step-by-step guidance, code scaffolding, and setup help. All code was run, tested, and reviewed by the team.
-
-**People**
-- <Teammates / TAs / classmates who helped>
